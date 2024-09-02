@@ -1,0 +1,1 @@
+A portfolio showcasing data analysis projects, including a sales analysis using Google BigQuery.
